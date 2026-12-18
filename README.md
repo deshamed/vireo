@@ -6,8 +6,6 @@ Vireo is a browser for 64-bit Windows, based on Firefox.
 
 [Source code (zip)](https://github.com/proxyvxy/vireo/releases/latest/download/vireo-source.zip)
 
-Updates: open Settings > Updates in Vireo, paste the link below, and press Check for updates.
+[Update file](https://github.com/proxyvxy/vireo/releases/latest/download/update.json)
 
-```
-https://github.com/proxyvxy/vireo/releases/latest/download/update.json
-```
+Updates: Vireo checks for updates shortly after launch, every 30 minutes, and when you press Check for updates in Settings > Updates.
