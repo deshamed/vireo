@@ -2,6 +2,8 @@
 
 Vireo is a browser for 64-bit Windows and Linux, based on Firefox.
 
+Vireo uses a black-and-white interface. The main logo is a white bird on a black tile, and private windows use a black bird on a white tile.
+
 ## Download
 
 **Windows (64-bit):** [Download Vireo](https://github.com/proxyvxy/vireo/releases/latest/download/vireo-setup.exe)
